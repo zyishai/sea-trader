@@ -1,7 +1,7 @@
 {
   "name": "ctrader",
   "version": "3.2.0",
-  "description": "Turn-based strategic trading game",
+  "description": "Trading game for the terminal, inspired by Taipan! and set in 19th century East Asia",
   "type": "module",
   "publishConfig": {
     "access": "public",
@@ -31,10 +31,11 @@
     "terminal",
     "cli",
     "game",
-    "stragety",
+    "strategy",
     "fun",
     "trade",
-    "trading"
+    "trading",
+    "taipan"
   ],
   "author": "Yishai Zehavi",
   "license": "MIT",
@@ -45,7 +46,7 @@
   "bugs": {
     "url": "https://github.com/zyishai/sea-trader/issues"
   },
-  "homepage": "https://github.com/zyishai/sea-trader#readme",
+  "homepage": "https://www.yishaizehavi.com/projects/sea-trader/",
   "bin": "dist/cli.js",
   "engines": {
     "node": ">=18"
