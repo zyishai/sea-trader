@@ -1,5 +1,11 @@
 # ctrader
 
+## 3.2.1
+
+### Patch Changes
+
+- af724bb: Improve the npm description and keywords, and link to the page where the game can be played in the browser.
+
 ## 3.2.0
 
 ### Minor Changes

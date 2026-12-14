@@ -1,6 +1,6 @@
 {
   "name": "ctrader",
-  "version": "3.2.0",
+  "version": "3.2.1",
   "description": "Trading game for the terminal, inspired by Taipan! and set in 19th century East Asia",
   "type": "module",
   "publishConfig": {
